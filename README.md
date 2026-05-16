@@ -5,6 +5,7 @@ Automatically downloads all your payslips from Workday as PDFs. Built for termin
 ## Prerequisites
 
 - **Node.js** v18 or later ([nodejs.org](https://nodejs.org))
+- **One-time password setup completed** — log into Workday manually in your browser at least once and complete the one-time password setup before running this script
 
 ## Setup
 
